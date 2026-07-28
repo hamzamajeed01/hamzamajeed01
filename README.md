@@ -1,8 +1,8 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Hamza%20Majeed&fontSize=58&fontColor=ffffff&animation=fadeIn&desc=Chief%20Data%20Scientist%20%C2%B7%20Agentic%20AI%20%C2%B7%20RAG%20%C2%B7%20LLM%20Infrastructure&descSize=18&descAlignY=78" width="100%"/>
 
 <p align="center">
-  <a href="https://linkedin.com/in/hamzamajeed01"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:h.hamza9696hb@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://linkedin.com/in/hamzamajeed01"><img src="https://img.shields.io/badge/LinkedIn-hamzamajeed01-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:h.hamza9696hb@gmail.com"><img src="https://img.shields.io/badge/Email-h.hamza9696hb@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Lahore,%20Pakistan-Remote%20Worldwide-2C5364?style=flat-square" alt="Location"/>
 </p>
 
@@ -12,10 +12,10 @@ Chief Data Scientist at **Golden Gate Innovations** (US, remote). Joined as the 
 
 I build production AI systems, not demos:
 
-- **Agentic systems** — multi-agent orchestration for AI-assisted legal drafting (5 specialized agents coordinated via tool-calling), agentic payment workflows, and MCP-based tooling
-- **RAG infrastructure** — a hybrid Graph + Vector RAG stack on Qdrant and Neo4j: dense + BM25 retrieval with Reciprocal Rank Fusion, query rewriting, LLM entity extraction, and multi-hop graph reasoning, serving sub-second retrieval across multi-tenant collections
-- **Backend at scale** — multi-tenant REST and SSE streaming APIs on PostgreSQL, async job processing, and document pipelines handling 50K+ legal files monthly
-- **LLM evaluation and cost engineering** — LLM-as-judge harnesses, golden test sets, per-stage observability, and per-bot cost telemetry adopted across 30+ production LLM bots, cutting LLM spend by 30%+
+- **Agentic systems:** multi-agent orchestration for AI-assisted legal drafting (5 specialized agents coordinated via tool-calling), agentic payment workflows, and MCP-based tooling
+- **RAG infrastructure:** a hybrid Graph + Vector RAG stack on Qdrant and Neo4j with dense + BM25 retrieval, Reciprocal Rank Fusion, query rewriting, LLM entity extraction, and multi-hop graph reasoning, serving sub-second retrieval across multi-tenant collections
+- **Backend at scale:** multi-tenant REST and SSE streaming APIs on PostgreSQL, async job processing, and document pipelines handling 50K+ legal files monthly
+- **LLM evaluation and cost engineering:** LLM-as-judge harnesses, golden test sets, per-stage observability, and per-bot cost telemetry adopted across 30+ production LLM bots, cutting LLM spend by 30%+
 
 ## Impact at a Glance
 
@@ -79,45 +79,32 @@ I build production AI systems, not demos:
 
 ## Featured Work
 
-**Saaeb — AI-Assisted Insurance Claim Re-Filing** *(Health-Tech, Saudi Arabia)*
+**Saaeb: AI-Assisted Insurance Claim Re-Filing** *(Health-Tech, Saudi Arabia)*
 Architected the backend that automates re-filing of carrier-rejected medical claims for Saudi clinics. Multi-tenant, role-based claims lifecycle on Express 5, TypeScript, Drizzle, and PostgreSQL; document intelligence via AWS Textract and Bedrock Data Automation blueprints; Claude on Bedrock diagnoses rejection reasons and auto-drafts carrier-compliant resubmissions. Built for scale: 300 files per claim, signed-URL uploads, circuit breakers, layered DDD.
 
-**Agentic Manuscript Review — Multi-Agent Peer Review with IEEE Rubric**
+**Agentic Manuscript Review: Multi-Agent Peer Review with IEEE Rubric**
 Multi-agent system where an orchestrator decomposes an uploaded manuscript, runs rubric-specific sub-agents in parallel, and consolidates findings into a structured peer review with quantitative scoring, plus a conversational RAG layer so authors can interrogate the review. *(Python, LangChain, Qdrant, FastAPI)*
 
-**HIRE-SMART — AI CV Scoring & Ranking Platform**
+**HIRE-SMART: AI CV Scoring & Ranking Platform**
 Resume evaluation platform automating CV screening against job descriptions with 88% matching accuracy. Trained a custom spaCy NER transformer (Prodigy-annotated) reaching 92% entity-extraction accuracy on 5K+ resumes. *(MERN + Flask, TensorFlow)*
 
-**Repository Security Tool — Enterprise Git Protection**
+**Repository Security Tool: Enterprise Git Protection**
 Git repository security system preventing repo hijacking and unauthorized access with real-time monitoring, access control, and anomaly detection. *(Python, Flask, Redis, PostgreSQL)*
 
 ## Experience
 
-- **Chief Data Scientist** — Golden Gate Innovations, US (Remote) · Sep 2025 – Present
-- **Founding AI Engineer** — Golden Gate Innovations, US (Remote) · Feb 2024 – Sep 2025
-- **Software Engineer** — i2c Inc., Lahore · Jun 2024 – Mar 2025
-- **Teaching Assistant** — FAST NUCES, Lahore · Aug 2022 – May 2024
+- **Chief Data Scientist** · Golden Gate Innovations, US (Remote) · Sep 2025 - Present
+- **Founding AI Engineer** · Golden Gate Innovations, US (Remote) · Feb 2024 - Sep 2025
+- **Software Engineer** · i2c Inc., Lahore · Jun 2024 - Mar 2025
+- **Teaching Assistant** · FAST NUCES, Lahore · Aug 2022 - May 2024
 
-**BS Computer Science**, FAST NUCES — CGPA 3.62/4.0, Bronze Medalist (Academic Excellence)
-
-## GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hamzamajeed01&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hamzamajeed01&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=hamzamajeed01&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
+**BS Computer Science**, FAST NUCES · CGPA 3.62/4.0 · Bronze Medalist (Academic Excellence)
 
 ## Contact
 
 Always open to conversations about agentic architectures, RAG at scale, LLM evaluation, and taking AI products from prototype to production.
 
-<p align="center">
-  <a href="https://linkedin.com/in/hamzamajeed01"><img src="https://img.shields.io/badge/LinkedIn-hamzamajeed01-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:h.hamza9696hb@gmail.com"><img src="https://img.shields.io/badge/Email-h.hamza9696hb@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+**Email:** [h.hamza9696hb@gmail.com](mailto:h.hamza9696hb@gmail.com)
+**LinkedIn:** [linkedin.com/in/hamzamajeed01](https://linkedin.com/in/hamzamajeed01)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%"/>
